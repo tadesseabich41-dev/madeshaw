@@ -1,0 +1,543 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+    <title>Madeshaw Abich | Personal Portfolio</title>
+
+    <meta
+      name="description"
+      content="Madeshaw Abich - Information Systems Student and Web Developer"
+    />
+
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Noto+Sans+Ethiopic:wght@400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+
+    <link rel="stylesheet" href="style.css" />
+
+    <style>
+      .about-details a,
+      .contact-info a {
+        color: #1685e8;
+        font-weight: 600;
+        overflow-wrap: anywhere;
+      }
+
+      .about-details a:hover,
+      .contact-info a:hover {
+        text-decoration: underline;
+      }
+    </style>
+  </head>
+
+  <body>
+    <!-- NAVIGATION -->
+    <header class="header">
+      <nav class="navbar container">
+        <a href="#home" class="logo">Madeshaw<span>.</span></a>
+
+        <ul class="nav-links" id="navLinks">
+          <li><a href="#home" data-en="Home" data-am="መነሻ">Home</a></li>
+          <li><a href="#about" data-en="About" data-am="ስለ እኔ">About</a></li>
+          <li>
+            <a href="#education" data-en="Education" data-am="ትምህርት"
+              >Education</a
+            >
+          </li>
+          <li><a href="#skills" data-en="Skills" data-am="ክህሎቶች">Skills</a></li>
+          <li>
+            <a href="#projects" data-en="Projects" data-am="ፕሮጀክቶች">Projects</a>
+          </li>
+          <li>
+            <a href="#services" data-en="Services" data-am="አገልግሎቶች"
+              >Services</a
+            >
+          </li>
+          <li>
+            <a href="#contact" data-en="Contact" data-am="አግኙኝ">Contact</a>
+          </li>
+        </ul>
+
+        <div class="nav-actions">
+          <button
+            id="themeBtn"
+            class="theme-btn"
+            type="button"
+            aria-label="Switch to dark mode"
+          >
+            🌙
+          </button>
+          <button id="languageBtn" class="language-btn" type="button">
+            አማ
+          </button>
+          <button
+            id="menuBtn"
+            class="menu-btn"
+            type="button"
+            aria-label="Open navigation"
+          >
+            ☰
+          </button>
+        </div>
+      </nav>
+    </header>
+
+    <main>
+      <!-- HERO SECTION -->
+      <section class="hero" id="home">
+        <div class="container hero-content">
+          <div class="hero-text">
+            <p
+              class="welcome"
+              data-en="WELCOME TO MY PORTFOLIO"
+              data-am="ወደ ፖርትፎሊዮዬ እንኳን በደህና መጡ"
+            >
+              WELCOME TO MY PORTFOLIO
+            </p>
+
+            <h1><span class="name">Madeshaw Abich</span></h1>
+
+            <h2
+              data-en="Information Systems Student | Web Developer"
+              data-am="የInformation Systems ተማሪ | የድረገጽ አበልጻጊ"
+            >
+              Information Systems Student | Web Developer
+            </h2>
+
+            <p
+              class="hero-description"
+              data-en="I am passionate about technology, software development, and creating useful digital solutions."
+              data-am="ስለ ቴክኖሎጂ፣ ሶፍትዌር ልማት እና ጠቃሚ ዲጂታል መፍትሄዎችን ስለመፍጠር ፍላጎት አለኝ።"
+            >
+              I am passionate about technology, software development, and
+              creating useful digital solutions.
+            </p>
+
+            <div class="hero-buttons">
+              <a
+                href="#projects"
+                class="btn primary-btn"
+                data-en="View My Projects"
+                data-am="ፕሮጀክቶቼን ይመልከቱ"
+                >View My Projects</a
+              >
+              <a
+                href="#contact"
+                class="btn secondary-btn"
+                data-en="Contact Me"
+                data-am="አግኙኝ"
+                >Contact Me</a
+              >
+            </div>
+          </div>
+
+          <div class="hero-image">
+            <div class="profile-circle">
+              <img
+                src="images/profile.jpg"
+                alt="Madeshaw Abich"
+                id="profileImage"
+              />
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- ABOUT SECTION -->
+      <section class="section" id="about">
+        <div class="container">
+          <h2 class="section-title" data-en="About Me" data-am="ስለ እኔ">
+            About Me
+          </h2>
+          <p
+            class="section-subtitle"
+            data-en="Get to know more about me"
+            data-am="ስለ እኔ ተጨማሪ ይወቁ"
+          >
+            Get to know more about me
+          </p>
+
+          <div class="about-card">
+            <h3 data-en="Who Am I?" data-am="እኔ ማን ነኝ?">Who Am I?</h3>
+
+            <p
+              data-en="My name is Madeshaw Abich. I am an Information Systems student at the University of Gondar. I am interested in web development, information systems, and database management."
+              data-am="ስሜ ማደሽው አብች ነው። በጎንደር ዩኒቨርሲቲ የInformation Systems ተማሪ ነኝ። በድረገጽ ልማት፣ በመረጃ ሥርዓቶች እና በዳታቤዝ አስተዳደር ፍላጎት አለኝ።"
+            >
+              My name is Madeshaw Abich. I am an Information Systems student at
+              the University of Gondar. I am interested in web development,
+              information systems, and database management.
+            </p>
+
+            <div class="about-details">
+              <p><strong>Full Name:</strong> Madeshaw Abich</p>
+              <p><strong>University:</strong> University of Gondar</p>
+              <p><strong>Department:</strong> Information Systems</p>
+              <p>
+                <strong>Location:</strong>
+                <a
+                  href="https://www.google.com/maps/search/?api=1&query=Gondar%2C+Ethiopia"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  >Gondar, Ethiopia</a
+                >
+              </p>
+              <p>
+                <strong>Email:</strong>
+                <a href="mailto:tadesseabich41@gmail.com"
+                  >tadesseabich41@gmail.com</a
+                >
+              </p>
+              <p>
+                <strong>Phone:</strong>
+                <a href="tel:+251945186210">+251945186210</a>
+              </p>
+              <p>
+                <strong>Telegram:</strong>
+                <a
+                  href="https://t.me/Ta45"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  >@Ta45</a
+                >
+              </p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- EDUCATION SECTION -->
+      <section class="section light-bg" id="education">
+        <div class="container">
+          <h2 class="section-title" data-en="My Education" data-am="ትምህርቴ">
+            My Education
+          </h2>
+
+          <div class="education-card">
+            <div class="education-icon">🎓</div>
+            <div>
+              <h3>University of Gondar</h3>
+              <p
+                data-en="Department of Information Systems"
+                data-am="የInformation Systems ዲፓርትመንት"
+              >
+                Department of Information Systems
+              </p>
+              <span data-en="Higher Education" data-am="ከፍተኛ ትምህርት"
+                >Higher Education</span
+              >
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- SKILLS SECTION -->
+      <section class="section" id="skills">
+        <div class="container">
+          <h2 class="section-title" data-en="My Skills" data-am="ክህሎቶቼ">
+            My Skills
+          </h2>
+
+          <div class="skills-grid">
+            <div class="skill-card">
+              <div class="skill-icon">🌐</div>
+              <h3>HTML</h3>
+              <div class="progress"><span style="width: 50%"></span></div>
+            </div>
+            <div class="skill-card">
+              <div class="skill-icon">🎨</div>
+              <h3>CSS</h3>
+              <div class="progress"><span style="width: 45%"></span></div>
+            </div>
+            <div class="skill-card">
+              <div class="skill-icon">⚡</div>
+              <h3>JavaScript</h3>
+              <div class="progress"><span style="width: 40%"></span></div>
+            </div>
+            <div class="skill-card">
+              <div class="skill-icon">⚛️</div>
+              <h3>React</h3>
+              <div class="progress"><span style="width: 45%"></span></div>
+            </div>
+            <div class="skill-card">
+              <div class="skill-icon">🐍</div>
+              <h3>Python</h3>
+              <div class="progress"><span style="width: 55%"></span></div>
+            </div>
+            <div class="skill-card">
+              <div class="skill-icon">🗄️</div>
+              <h3>MySQL</h3>
+              <div class="progress"><span style="width: 30%"></span></div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- PROJECTS SECTION -->
+      <section class="section light-bg" id="projects">
+        <div class="container">
+          <h2 class="section-title" data-en="My Projects" data-am="ፕሮጀክቶቼ">
+            My Projects
+          </h2>
+          <p
+            class="section-subtitle"
+            data-en="Some projects I have worked on"
+            data-am="የሠራኋቸው አንዳንድ ፕሮጀክቶች"
+          >
+            Some projects I have worked on
+          </p>
+
+          <div class="projects-grid">
+            <article class="project-card">
+              <div class="project-icon">💻</div>
+              <h3>Personal Portfolio</h3>
+              <p
+                data-en="A personal website to introduce myself, my skills, and my projects."
+                data-am="ራሴን፣ ክህሎቶቼን እና ፕሮጀክቶቼን የሚያስተዋውቅ የግል ድረገጽ።"
+              >
+                A personal website to introduce myself, my skills, and my
+                projects.
+              </p>
+              <div class="tags">
+                <span class="tag">HTML</span>
+                <span class="tag">CSS</span>
+                <span class="tag">JavaScript</span>
+              </div>
+            </article>
+
+            <article class="project-card">
+              <div class="project-icon">💊</div>
+              <h3>Hayile Mekaeil Pharmacy</h3>
+              <p
+                data-en="A pharmacy management system concept for medicine and stock management."
+                data-am="መድሃኒትን እና እቃዎችን ለማስተዳደር የተዘጋጀ የፋርማሲ ሲስተም።"
+              >
+                A pharmacy management system concept for medicine and stock
+                management.
+              </p>
+              <div class="tags">
+                <span class="tag">React</span>
+                <span class="tag">Express</span>
+                <span class="tag">MySQL</span>
+              </div>
+            </article>
+
+            <article class="project-card">
+              <div class="project-icon">📅</div>
+              <h3>Calendar Mobile App</h3>
+              <p
+                data-en="A mobile calendar app concept for viewing dates and organizing daily plans."
+                data-am="ቀናትን ለማየት እና ዕለታዊ ዕቅዶችን ለማደራጀት የተዘጋጀ የሞባይል ቀን መቁጠሪያ መተግበሪያ።"
+              >
+                A mobile calendar app concept for viewing dates and organizing
+                daily plans.
+              </p>
+              <div class="tags">
+                <span class="tag">Mobile App</span>
+                <span class="tag">Android</span>
+              </div>
+            </article>
+
+            <article class="project-card">
+              <div class="project-icon">🚌</div>
+              <h3>Smart Bus Transportation</h3>
+              <p
+                data-en="A smart bus transportation system with web pages and an admin dashboard for managing transport services."
+                data-am="የትራንስፖርት አገልግሎቶችን ለማስተዳደር የሚያስችል ድረገጾችና የአድሚን ዳሽቦርድ ያለው ዘመናዊ የአውቶቡስ ትራንስፖርት ሲስተም።"
+              >
+                A smart bus transportation system with web pages and an admin
+                dashboard for managing transport services.
+              </p>
+              <div class="tags">
+                <span class="tag">HTML</span>
+                <span class="tag">CSS</span>
+                <span class="tag">JavaScript</span>
+                <span class="tag">Node.js</span>
+              </div>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- SERVICES SECTION -->
+      <section class="section" id="services">
+        <div class="container">
+          <h2 class="section-title" data-en="My Services" data-am="አገልግሎቶቼ">
+            My Services
+          </h2>
+          <p
+            class="section-subtitle"
+            data-en="Services and solutions I can provide"
+            data-am="ማቅረብ የምችላቸው አገልግሎቶችና መፍትሄዎች"
+          >
+            Services and solutions I can provide
+          </p>
+
+          <div class="services-grid">
+            <div class="service-card">
+              <div class="service-icon">🌍</div>
+              <h3 data-en="Web Development" data-am="የድረገጽ ልማት">
+                Web Development
+              </h3>
+              <p
+                data-en="Building responsive and user-friendly websites."
+                data-am="ለተጠቃሚ ተስማሚ እና Responsive ድረገጾችን መገንባት።"
+              >
+                Building responsive and user-friendly websites.
+              </p>
+            </div>
+
+            <div class="service-card">
+              <div class="service-icon">🗄️</div>
+              <h3 data-en="Database Management" data-am="ዳታቤዝ አስተዳደር">
+                Database Management
+              </h3>
+              <p
+                data-en="Designing and managing database systems."
+                data-am="ዳታቤዝ ሲስተሞችን መንደፍ እና ማስተዳደር።"
+              >
+                Designing and managing database systems.
+              </p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- CV SECTION -->
+      <section class="section light-bg" id="cv">
+        <div class="container cv-content">
+          <h2
+            class="section-title"
+            data-en="Download My CV"
+            data-am="የስራ ልምድ ማስረጃዬን ያውርዱ"
+          >
+            Download My CV
+          </h2>
+          <p
+            data-en="Download my CV to learn more about my education and skills."
+            data-am="ስለ ትምህርቴ እና ክህሎቶቼ ተጨማሪ ለማወቅ CVዬን ያውርዱ።"
+          >
+            Download my CV to learn more about my education and skills.
+          </p>
+
+          <a
+            href="files/Madeshaw_Abich_CV.pdf"
+            class="btn primary-btn"
+            download
+          >
+            📄 <span data-en="Download CV" data-am="CV አውርድ">Download CV</span>
+          </a>
+        </div>
+      </section>
+
+      <!-- CONTACT SECTION -->
+      <section class="section" id="contact">
+        <div class="container">
+          <h2 class="section-title" data-en="Contact Me" data-am="አግኙኝ">
+            Contact Me
+          </h2>
+          <p
+            class="section-subtitle"
+            data-en="Let's connect and work together"
+            data-am="እንገናኝ እና አብረን እንስራ"
+          >
+            Let's connect and work together
+          </p>
+
+          <div class="contact-grid">
+            <div class="contact-info">
+              <h3 data-en="Contact Information" data-am="የመገናኛ መረጃ">
+                Contact Information
+              </h3>
+              <p>
+                📧
+                <a href="mailto:tadesseabichd41@gmail.com"
+                  >tadesseabichd41@gmail.com</a
+                >
+              </p>
+              <p>📞 <a href="tel:+251945186210">+251945186210</a></p>
+              <p>
+                ✈️ Telegram:
+                <a
+                  href="https://t.me/Ta45"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  >@Ta45</a
+                >
+              </p>
+              <p>
+                📍
+                <a
+                  href="https://www.google.com/maps/search/?api=1&query=Gondar%2C+Ethiopia"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  >Gondar, Ethiopia</a
+                >
+              </p>
+            </div>
+
+            <form class="contact-form" id="contactForm">
+              <input
+                type="text"
+                id="visitorName"
+                placeholder="Your Name"
+                data-placeholder-en="Your Name"
+                data-placeholder-am="ስምዎ"
+                required
+              />
+              <input
+                type="email"
+                id="visitorEmail"
+                placeholder="Your Email"
+                data-placeholder-en="Your Email"
+                data-placeholder-am="ኢሜይልዎ"
+                required
+              />
+              <textarea
+                id="visitorMessage"
+                placeholder="Your Message"
+                data-placeholder-en="Your Message"
+                data-placeholder-am="መልዕክትዎ"
+                rows="6"
+                required
+              ></textarea>
+              <button
+                type="submit"
+                class="btn primary-btn"
+                data-en="Send Message"
+                data-am="መልዕክት ላክ"
+              >
+                Send Message
+              </button>
+              <p id="formMessage" class="form-message" role="status"></p>
+            </form>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <!-- FOOTER -->
+    <footer class="footer">
+      <div class="container">
+        <p>
+          © <span id="year"></span> Madeshaw Abich.
+          <span data-en="All Rights Reserved." data-am="መብቱ የተጠበቀ ነው።"
+            >All Rights Reserved.</span
+          >
+        </p>
+      </div>
+    </footer>
+
+    <button id="backToTop" class="back-to-top" aria-label="Back to top">
+      ↑
+    </button>
+
+    <script src="script.js"></script>
+  </body>
+</html>
